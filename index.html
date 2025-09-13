@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sea Monster Hunt - First Person Adventure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>🚢 SEA MONSTER HUNT 🦈</h1>
+            <div class="game-info">
+                <div class="health">Health: <span id="health">100</span></div>
+                <div class="score">Score: <span id="score">0</span></div>
+                <div class="ammo">Ammo: <span id="ammo">30</span></div>
+                <div class="wave">Wave: <span id="wave">1</span></div>
+            </div>
+        </div>
+        
+        <div class="game-controls">
+            <button id="startBtn" class="control-btn">Start Hunt</button>
+            <button id="pauseBtn" class="control-btn">Pause</button>
+            <button id="reloadBtn" class="control-btn">Reload</button>
+        </div>
+        
+        <div class="viewport-container">
+            <canvas id="gameCanvas" width="1000" height="600"></canvas>
+            <div class="crosshair">
+                <div class="vertical-top"></div>
+                <div class="vertical-bottom"></div>
+                <div class="center-dot"></div>
+            </div>
+            <div class="damage-indicator" id="damageIndicator"></div>
+        </div>
+        
+        <div class="bubble-container" id="bubbleContainer"></div>
+        
+        <div class="hud-overlay">
+            <div class="compass">
+                <div class="compass-needle" id="compassNeedle"></div>
+                <div class="compass-text">N</div>
+            </div>
+            <div class="radar">
+                <div class="radar-sweep" id="radarSweep"></div>
+                <div class="radar-dots" id="radarDots"></div>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <h3>How to Hunt:</h3>
+            <p>🎯 Click to SHOOT at sea monsters</p>
+            <p>🖱️ Move mouse to AIM your weapon</p>
+            <p>🔄 Click RELOAD when out of ammo</p>
+            <p>🦈 Hunt Sharks (50 pts) 🐙 Hunt Krakens (100 pts) 🐋 Hunt Leviathans (200 pts)</p>
+            <p>💀 LEGENDARY BOSSES: El Gran Maja (500 pts) 🌊 The Bloop (1000 pts)</p>
+            <p>⚠️ Avoid monster attacks or lose health!</p>
+            <p>🌊 Survive increasing waves of sea monsters!</p>
+        </div>
+        
+        <div class="game-over" id="gameOverScreen">
+            <h2>Hunt Complete!</h2>
+            <p>Final Score: <span id="finalScore">0</span></p>
+            <p>Waves Survived: <span id="finalWave">0</span></p>
+            <button id="restartBtn" class="control-btn">Hunt Again</button>
+        </div>
+        
+        <div class="wave-complete" id="waveCompleteScreen">
+            <h2>Wave Cleared!</h2>
+            <p>Prepare for the next wave...</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
